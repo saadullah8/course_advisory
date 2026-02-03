@@ -106,7 +106,7 @@ if (is_admin_logged_in()) {
         }
 
         .btn-login {
-            background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+            background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
             border: none;
             color: white;
             padding: 12px 30px;
@@ -119,8 +119,17 @@ if (is_admin_logged_in()) {
         .btn-login:hover {
             transform: translateY(-2px);
             box-shadow: 0 5px 15px rgba(37, 99, 235, 0.4);
-            background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%);
+            background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 100%);
             color: white;
+        }
+
+        .btn-login-admin {
+            background: linear-gradient(135deg, #f97316 0%, #fb923c 100%);
+        }
+
+        .btn-login-admin:hover {
+            box-shadow: 0 5px 15px rgba(249, 115, 22, 0.4);
+            background: linear-gradient(135deg, #ea580c 0%, #f97316 100%);
         }
 
         .features {
@@ -189,7 +198,7 @@ if (is_admin_logged_in()) {
                             </div>
                             <h3 class="text-center">Admin Portal</h3>
                             <p class="text-center">Manage courses, students, and system settings with full administrative control.</p>
-                            <a href="/course_advisor/admin/login.php" class="btn btn-login">
+                            <a href="/course_advisor/admin/login.php" class="btn btn-login btn-login-admin">
                                 <i class="bi bi-box-arrow-in-right me-2"></i>Admin Login
                             </a>
                         </div>
